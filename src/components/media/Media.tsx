@@ -24,10 +24,15 @@ export const Media = forwardRef<HTMLDivElement, Props>(function Media(
   ref,
 ) {
   const { video, image, alt, plate } = slot;
+  // Default to `relative` so `fill` images have a positioned parent, but never
+  // alongside a caller-supplied position: two position utilities conflict and
+  // the wrapper can collapse to zero height.
+  const positioned = /(^|\s)(absolute|fixed|sticky)(\s|$)/.test(className);
+  const wrapperClass = `${positioned ? "" : "relative "}overflow-hidden ${className}`;
 
   if (video && (video.mp4 || video.webm || video.mobileWebm || video.mobileMp4)) {
     return (
-      <div ref={ref} className={`relative overflow-hidden ${className}`}>
+      <div ref={ref} className={wrapperClass}>
         <video
           className="grade absolute inset-0 h-full w-full object-cover"
           poster={image}
@@ -49,7 +54,7 @@ export const Media = forwardRef<HTMLDivElement, Props>(function Media(
 
   if (image) {
     return (
-      <div ref={ref} className={`relative overflow-hidden ${className}`}>
+      <div ref={ref} className={wrapperClass}>
         <Image
           src={image}
           alt={alt}
@@ -63,7 +68,7 @@ export const Media = forwardRef<HTMLDivElement, Props>(function Media(
   }
 
   return (
-    <div ref={ref} role="img" aria-label={alt} data-placeholder-media={plate} className={`relative overflow-hidden ${className}`}>
+    <div ref={ref} role="img" aria-label={alt} data-placeholder-media={plate} className={wrapperClass}>
       <div className="absolute inset-0">
         <Plate id={plate} />
       </div>
