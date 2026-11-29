@@ -21,7 +21,7 @@ export const founder = {
   name: "Davon Dorsey Jr.",
   role: "Founder",
   /** Set to "/media/founder.jpg" once the portrait is added to public/media. */
-  photo: undefined as string | undefined,
+  photo: "/media/founder.jpg" as string | undefined,
   linkedin: "https://www.linkedin.com/in/davon-dorsey-jr-3562ab2bb/",
 };
 

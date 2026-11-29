@@ -20,14 +20,15 @@ export function Founder() {
               alt={`Portrait of ${founder.name}, ${founder.role} of Legacy Holdings`}
               fill
               sizes="(min-width:768px) 320px, 80vw"
-              className="object-cover [filter:grayscale(1)_contrast(1.05)]"
+              quality={90}
+              className="object-cover object-[50%_35%] [filter:saturate(0.8)_sepia(0.1)_brightness(1.08)_contrast(1.02)]"
             />
           ) : (
             <div aria-hidden className="absolute inset-0 flex items-center justify-center border border-bronze/25">
               <span className="font-serif text-[clamp(4rem,8vw,6.5rem)] leading-none text-bronze/80">{initials}</span>
             </div>
           )}
-          <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-obsidian/50 to-transparent" />
+          <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-obsidian/35 to-transparent to-60%" />
         </div>
       </div>
 
