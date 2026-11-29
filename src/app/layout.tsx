@@ -59,6 +59,13 @@ const jsonLd = {
   description: site.description,
   slogan: "Built for generations",
   email: site.contactEmail,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: site.location.city,
+    addressRegion: site.location.regionCode,
+    addressCountry: site.location.country,
+  },
+  areaServed: { "@type": "Country", name: "United States" },
   sameAs: [site.linkedin],
   founder: { "@type": "Person", name: founder.name, jobTitle: founder.role, sameAs: [founder.linkedin] },
 };

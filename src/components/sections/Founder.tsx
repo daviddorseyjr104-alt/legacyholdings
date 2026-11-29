@@ -39,7 +39,7 @@ export function Founder() {
         </p>
         <h3 className="mt-6 font-serif text-[clamp(2.5rem,1.6rem+3vw,4.5rem)] leading-none text-ivory">{founder.name}</h3>
         <p className="text-eyebrow mt-4 text-steel">
-          {founder.role}, {site.name}
+          {founder.role}, {site.name} · {site.location.city}, {site.location.region}
         </p>
         <p className="mt-8 max-w-xl text-lede text-ivory/75">
           {founder.name.replace(/ Jr\.$/, "")} founded Legacy Holdings to give established business owners a partner who

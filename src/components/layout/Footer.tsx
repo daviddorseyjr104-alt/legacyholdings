@@ -18,6 +18,9 @@ export function Footer() {
         <div className="lg:col-span-5">
           <Wordmark />
           <p className="mt-8 max-w-sm font-serif text-2xl leading-snug text-ivory/85">{site.mission}</p>
+          <p className="text-eyebrow mt-8 text-steel">
+            {site.location.city}, {site.location.region} · Serving {site.serviceArea}
+          </p>
         </div>
         <nav aria-label="Footer" className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-6 lg:col-start-7">
           <div>

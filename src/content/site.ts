@@ -15,6 +15,8 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "daviddorseyjr104@gmail.com",
   linkedin: "https://www.linkedin.com/in/davon-dorsey-jr-3562ab2bb/",
+  location: { city: "Torrance", region: "California", regionCode: "CA", country: "US" },
+  serviceArea: "the United States",
 };
 
 export const founder = {

@@ -119,7 +119,10 @@ export function Contact() {
                 ))}
               </ol>
               <div data-reveal className="mt-10 space-y-3 text-[15px]">
-                <p className="text-eyebrow text-steel">Prefer to reach out directly?</p>
+                <p className="text-ivory/70">
+                  Based in {site.location.city}, {site.location.region}. Partnering with business owners across {site.serviceArea}.
+                </p>
+                <p className="text-eyebrow pt-4 text-steel">Prefer to reach out directly?</p>
                 <p>
                   <a href={`mailto:${site.contactEmail}`} className="text-ivory/85 underline underline-offset-4 hover:text-ivory">
                     {site.contactEmail}
