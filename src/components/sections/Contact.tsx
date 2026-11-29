@@ -6,7 +6,7 @@ import { useId, useRef, useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { RevealGroup, SplitReveal } from "@/components/ui/Reveal";
 import { SectionRule } from "@/components/ui/primitives";
-import { contact } from "@/content/site";
+import { contact, site } from "@/content/site";
 import { flattenErrors, inquirySchema, type InquiryField, type InquiryResponse } from "@/lib/inquiry";
 
 type Status = "idle" | "submitting" | "success" | "error";
@@ -118,6 +118,19 @@ export function Contact() {
                   </li>
                 ))}
               </ol>
+              <div data-reveal className="mt-10 space-y-3 text-[15px]">
+                <p className="text-eyebrow text-steel">Prefer to reach out directly?</p>
+                <p>
+                  <a href={`mailto:${site.contactEmail}`} className="text-ivory/85 underline underline-offset-4 hover:text-ivory">
+                    {site.contactEmail}
+                  </a>
+                </p>
+                <p>
+                  <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="text-ivory/85 underline underline-offset-4 hover:text-ivory">
+                    LinkedIn<span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                </p>
+              </div>
             </RevealGroup>
           </div>
 

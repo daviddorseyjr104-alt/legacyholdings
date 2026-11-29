@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Mono, Instrument_Serif, Inter_Tight } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { Nav } from "@/components/layout/Nav";
-import { site } from "@/content/site";
+import { founder, site } from "@/content/site";
 import "./globals.css";
 
 // next/font downloads these at build time and self-hosts them: no runtime
@@ -58,6 +58,9 @@ const jsonLd = {
   url: site.url,
   description: site.description,
   slogan: "Built for generations",
+  email: site.contactEmail,
+  sameAs: [site.linkedin],
+  founder: { "@type": "Person", name: founder.name, jobTitle: founder.role, sameAs: [founder.linkedin] },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

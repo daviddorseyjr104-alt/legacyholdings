@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import { BrandSymbol } from "@/components/brand/Logo";
+import { Founder } from "@/components/sections/Founder";
 import { RevealGroup, SplitReveal } from "@/components/ui/Reveal";
 import { SectionRule } from "@/components/ui/primitives";
 import { about, philosophy } from "@/content/site";
@@ -62,6 +63,8 @@ export function About() {
           </div>
         ))}
       </RevealGroup>
+
+      <Founder />
 
       <div className="mt-24 grid gap-16 lg:mt-32 lg:grid-cols-12 lg:gap-12">
         {/* Values */}

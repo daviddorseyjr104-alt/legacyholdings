@@ -45,7 +45,7 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <p className="text-eyebrow text-steel">Legal</p>
+            <p className="text-eyebrow text-steel">Contact &amp; legal</p>
             <ul className="mt-6 space-y-3">
               <li>
                 <Link href="/privacy" className="text-[15px] text-ivory/75 hover:text-ivory">
@@ -56,6 +56,11 @@ export function Footer() {
                 <Link href="/credits" className="text-[15px] text-ivory/75 hover:text-ivory">
                   Image credits
                 </Link>
+              </li>
+              <li>
+                <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="text-[15px] text-ivory/75 hover:text-ivory">
+                  LinkedIn<span className="sr-only"> (opens in a new tab)</span>
+                </a>
               </li>
               {site.contactEmail ? (
                 <li>

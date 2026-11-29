@@ -13,7 +13,16 @@ export const site = {
     "Legacy Holdings partners with established business owners to strengthen operations, develop leadership, and build companies designed to thrive for generations.",
   mission: "Preserve, strengthen, and build enduring businesses for generations.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || undefined,
+  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "daviddorseyjr104@gmail.com",
+  linkedin: "https://www.linkedin.com/in/davon-dorsey-jr-3562ab2bb/",
+};
+
+export const founder = {
+  name: "Davon Dorsey Jr.",
+  role: "Founder",
+  /** Set to "/media/founder.jpg" once the portrait is added to public/media. */
+  photo: undefined as string | undefined,
+  linkedin: "https://www.linkedin.com/in/davon-dorsey-jr-3562ab2bb/",
 };
 
 export const nav = [
